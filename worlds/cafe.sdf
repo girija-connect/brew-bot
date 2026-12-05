@@ -7873,7 +7873,7 @@
     </model>
     <model name="stop_4">
       <static>true</static>
-      <pose>-3.1 -2.0 0 0 0 0</pose>
+      <pose>-3.30 -1.86 0 0 0 0</pose>
       <link name="link">
         <visual name="marker">
           <pose>0 0 0.02 0 0 0</pose>
@@ -7895,7 +7895,7 @@
     </model>
     <model name="stop_5">
       <static>true</static>
-      <pose>0.4 -2.0 0 0 0 0</pose>
+      <pose>0.30 -1.90 0 0 0 0</pose>
       <link name="link">
         <visual name="marker">
           <pose>0 0 0.02 0 0 0</pose>
@@ -7961,7 +7961,7 @@
     </model>
     <model name="robot_home">
       <static>true</static>
-      <pose>-6.55 2.6 0 0 0 0</pose>
+      <pose>-6.34 2.60 0 0 0 0</pose>
       <link name="link">
         <visual name="marker">
           <pose>0 0 0.02 0 0 0</pose>
@@ -7983,7 +7983,7 @@
     </model>
     <model name="order_point">
       <static>true</static>
-      <pose>-5.55 0.9 0 0 0 0</pose>
+      <pose>-5.55 0.95 0 0 0 0</pose>
       <link name="link">
         <visual name="marker">
           <pose>0 0 0.02 0 0 0</pose>
