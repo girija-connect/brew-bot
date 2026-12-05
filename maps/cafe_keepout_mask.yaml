@@ -1,0 +1,11 @@
+# Keep-out + preferred-lane mask for cafe_map
+#   pixel 254 (white) = preferred lane  --> cost 0
+#   pixel 175 (grey)  = other floor     --> cost 41  
+#   pixel   0 (black) = keep-out        --> lethal
+image: cafe_keepout_mask.pgm
+mode: scale
+resolution: 0.03
+origin: [-7.04, -5.05, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.25
