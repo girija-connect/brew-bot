@@ -1,0 +1,11 @@
+# LOCAL costmap keep-out mask = cafe_keepout_mask with black areas eroded by 0.36 m
+# (robot_radius 0.30 + 0.06 grid-rounding slack). The global mask already contains the safety
+# margin for the robot CENTRE; the local costmap checks the whole footprint, so it needs the
+# margin removed, otherwise the margin is counted twice and the robot sees itself in collision.
+image: cafe_keepout_mask_local.pgm
+mode: trinary
+resolution: 0.03
+origin: [-7.04, -5.05, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.25
