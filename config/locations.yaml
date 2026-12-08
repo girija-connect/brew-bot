@@ -1,0 +1,13 @@
+# Goal poses in the map frame (x [m], y [m], yaw [rad]).
+# Every pose keeps >= inflation_radius + marker_margin (0.65 m) 
+
+home:    {x: -6.34, y: 2.6,  yaw: 0.0}        # robot_home
+kitchen: {x: -5.55, y: 0.95, yaw: -2.390}     # order_point 
+tables:
+  table_1: {x: -3.2,  y: 2.05, yaw: 1.571}    # stop_1 -> round_table_1
+  table_2: {x: -0.9,  y: 2.05, yaw: 1.571}    # stop_2 -> round_table_2
+  table_3: {x: 1.4,   y: 2.05, yaw: 1.571}    # stop_3 -> round_table_3
+  table_4: {x: -3.30, y: -1.86, yaw: -0.611}  # stop_4 -> square_table_1
+  table_5: {x: 0.30,  y: -1.9,  yaw: -0.588}  # stop_5 -> square_table_2
+  table_6: {x: 5.65,  y: 1.85, yaw: 2.136}    # stop_6 -> cafe_lounge
+  table_7: {x: 3.9,   y: -3.0, yaw: -0.762}   # stop_7 -> window_bar
