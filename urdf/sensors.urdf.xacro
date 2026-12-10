@@ -76,6 +76,7 @@
         <update_rate>15</update_rate>
         <topic>camera/image_raw</topic>
         <ignition_frame_id>camera_link</ignition_frame_id>
+        <pose>0.08 0 0 0 0 0</pose>
         <camera>
           <horizontal_fov>1.2</horizontal_fov>
           <image>
