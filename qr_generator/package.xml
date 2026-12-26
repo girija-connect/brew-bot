@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>qr_generator</name>
+  <version>0.1.0</version>
+  <description>Table QR codes for Brew Bot</description>
+  <maintainer email="user@example.com">brew_bot maintainer</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>python3-qrcode</exec_depend>
+  <exec_depend>python3-pil</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>
